@@ -1,0 +1,93 @@
+{
+  "login": "PankajChauhanji",
+  "updated": "2026-12-27",
+  "commits_public": 660,
+  "commits_private": 1273,
+  "commits_this_year": 1831,
+  "contributions_total": 1965,
+  "streak_current": 5,
+  "streak_longest": 5,
+  "pull_requests": 11,
+  "repos_contributed": 20,
+  "repos_owned": 23,
+  "repos_private": 6,
+  "per_year": [
+    {
+      "year": 2019,
+      "public": 1,
+      "private": 0
+    },
+    {
+      "year": 2020,
+      "public": 11,
+      "private": 0
+    },
+    {
+      "year": 2021,
+      "public": 48,
+      "private": 12
+    },
+    {
+      "year": 2022,
+      "public": 28,
+      "private": 0
+    },
+    {
+      "year": 2023,
+      "public": 0,
+      "private": 0
+    },
+    {
+      "year": 2024,
+      "public": 2,
+      "private": 0
+    },
+    {
+      "year": 2025,
+      "public": 0,
+      "private": 0
+    },
+    {
+      "year": 2026,
+      "public": 570,
+      "private": 1261
+    }
+  ],
+  "languages": [
+    {
+      "name": "JavaScript",
+      "pct": 53.10867152884491,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "Python",
+      "pct": 30.834078826329563,
+      "color": "#3572A5"
+    },
+    {
+      "name": "HTML",
+      "pct": 8.036226478751471,
+      "color": "#e34c26"
+    },
+    {
+      "name": "CSS",
+      "pct": 7.532313628947445,
+      "color": "#663399"
+    },
+    {
+      "name": "C++",
+      "pct": 0.3509730067397487,
+      "color": "#f34b7d"
+    },
+    {
+      "name": "PowerShell",
+      "pct": 0.09523684009372917,
+      "color": "#012456"
+    },
+    {
+      "name": "Other",
+      "pct": 0.04249969029312767,
+      "color": "#6e7681"
+    }
+  ]
+}
